@@ -5,7 +5,7 @@ https://github.com/SergeyKiselev/Geometrics/blob/master/Geometrics.cs
 https://github.com/SergeyKiselev/Geometrics/blob/master/TestProjectGeometrics/UTestComponentGeometrics.cs
  
 #### Задание 2: 
-+ Реализован и представлен участок кода, демонстрирующий шаблоны проектирования «MVC» и «Стратегия», так же применение технологий binding для DataGrid и использования единой структуры класса «Network» для работы с БД SQL или Oracle, XML, DataGrid. 
++ Реализован и представлен участок кода, демонстрирующий шаблоны проектирования «MVC» и «Стратегия», так же применение технологий binding для DataGrid и использования единой структуры класса «Network» для работы с БД SQL или Oracle, XML, DataGrid.  
 https://github.com/SergeyKiselev/Geometrics/blob/master/Assert/Network.xaml  
 **Представление**  
 https://github.com/SergeyKiselev/Geometrics/blob/master/Assert/Network.xaml.cs  
